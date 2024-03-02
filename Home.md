@@ -1,1 +1,1 @@
-Welcome to the CozyClowCrew wiki!
+Welcome to the CozyClowCrew 30 day challenge!
