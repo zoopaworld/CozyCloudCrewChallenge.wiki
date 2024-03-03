@@ -13,7 +13,8 @@ Use Cases
 
 **Resources / links **   
 1. * https://aws.amazon.com/step-functions/
-1. * https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html
+1. * https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html   
+
 
 
 ## **Parameter store ** 
@@ -50,7 +51,7 @@ Parameter Store offers these benefits:
 **Resources / links   **   
 1. https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html
 1. https://www.rahulpnath.com/blog/aws-parameter-store/
-1. https://medium.com/awesome-cloud/aws-difference-between-secrets-manager-and-parameter-store-systems-manager-f02686604eae
+1. https://medium.com/awesome-cloud/aws-difference-between-secrets-manager-and-parameter-store-systems-manager-f02686604eae   
 
 **_## Further reading_**
 **## Transit gate VS VPC peering  ** 
