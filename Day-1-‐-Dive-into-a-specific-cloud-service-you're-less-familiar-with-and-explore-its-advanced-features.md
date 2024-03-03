@@ -1,4 +1,4 @@
-**AWS Step functions** : 
+## **AWS Step functions** :   
 AWS Step Functions is a visual workflow service that helps developers use AWS services to build distributed applications, automate processes, orchestrate microservices, and create data and machine learning (ML) pipelines. AWS Step Functions is a serverless orchestration service that lets you integrate with AWS Lambda functions and other AWS services to build business-critical applications. Through Step Functions' graphical console, you see your application’s workflow as a series of event-driven steps.  
  
 Step Functions are based on state machines and tasks. In Step Functions, a workflow is called a state machine, which is a series of event-driven steps. Each step in a workflow is called a state. A Task state represents a unit of work that another AWS service, such as AWS Lambda, performs. A Task state can call any AWS service or API.   
@@ -9,17 +9,14 @@ Use Cases
 * Automate extract, transform, and load (ETL) processes
 * Orchestrate large-scale parallel workloads
 * Orchestrate microservices
-* Automate security and IT functions
-  
+* Automate security and IT functions  
 
-
-Resources / links  
+**Resources / links **   
 1. * https://aws.amazon.com/step-functions/
 1. * https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html
 
 
-
-Parameter store  
+## **Parameter store ** 
 Parameter Store, a capability of AWS Systems Manager, provides secure, hierarchical storage for configuration data management and secrets management. You can store data such as passwords, database strings, Amazon Machine Image (AMI) IDs, and license codes as parameter values. You can store values as plain text or encrypted data. You can reference Systems Manager parameters in your scripts, commands, SSM documents, and configuration and automation workflows by using the unique name that you specified when you created the parameter.
 
 **Key Features:**
@@ -50,10 +47,11 @@ Parameter Store offers these benefits:
 * Software developers who want to store different logins and reference streams.
 * Administrators who want to receive notifications when their secrets and passwords are or aren't changed.
 
-Resources / links   
+**Resources / links   **   
 1. https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html
 1. https://www.rahulpnath.com/blog/aws-parameter-store/
 1. https://medium.com/awesome-cloud/aws-difference-between-secrets-manager-and-parameter-store-systems-manager-f02686604eae
 
-Transit gate VS VPC peering   
+**_## Further reading_**
+**## Transit gate VS VPC peering  ** 
 Ref: https://medium.com/awesome-cloud/aws-difference-between-vpc-peering-and-transit-gateway-comparison-aws-vpc-peering-vs-aws-transit-gateway-3640a464be2d
