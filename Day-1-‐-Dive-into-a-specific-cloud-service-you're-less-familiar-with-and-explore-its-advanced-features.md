@@ -13,12 +13,12 @@ Use Cases
 
 **Resources / links **   
 1. * https://aws.amazon.com/step-functions/
-1. * https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html   
+1. * https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html    
 
 
 
 ## **Parameter store ** 
-Parameter Store, a capability of AWS Systems Manager, provides secure, hierarchical storage for configuration data management and secrets management. You can store data such as passwords, database strings, Amazon Machine Image (AMI) IDs, and license codes as parameter values. You can store values as plain text or encrypted data. You can reference Systems Manager parameters in your scripts, commands, SSM documents, and configuration and automation workflows by using the unique name that you specified when you created the parameter.
+Parameter Store, a capability of AWS Systems Manager, provides secure, hierarchical storage for configuration data management and secrets management. You can store data such as passwords, database strings, Amazon Machine Image (AMI) IDs, and license codes as parameter values. You can store values as plain text or encrypted data. You can reference Systems Manager parameters in your scripts, commands, SSM documents, and configuration and automation workflows by using the unique name that you specified when you created the parameter.   
 
 **Key Features:**
 * Secure Storage: Parameter Store ensures the security of your sensitive data.
@@ -53,6 +53,6 @@ Parameter Store offers these benefits:
 1. https://www.rahulpnath.com/blog/aws-parameter-store/
 1. https://medium.com/awesome-cloud/aws-difference-between-secrets-manager-and-parameter-store-systems-manager-f02686604eae   
 
-**_## Further reading_**
+**_## Further reading_**   
 **## Transit gate VS VPC peering  ** 
 Ref: https://medium.com/awesome-cloud/aws-difference-between-vpc-peering-and-transit-gateway-comparison-aws-vpc-peering-vs-aws-transit-gateway-3640a464be2d
