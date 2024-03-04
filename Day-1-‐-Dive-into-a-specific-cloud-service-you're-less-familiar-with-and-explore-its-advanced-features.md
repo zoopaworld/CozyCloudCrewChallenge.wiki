@@ -9,9 +9,9 @@ Use Cases
 * Automate extract, transform, and load (ETL) processes
 * Orchestrate large-scale parallel workloads
 * Orchestrate microservices
-* Automate security and IT functions  
+* Automate security and IT functions   
 
-**Resources / links **   
+**Resources / links **    
 1. * https://aws.amazon.com/step-functions/
 1. * https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html    
 
