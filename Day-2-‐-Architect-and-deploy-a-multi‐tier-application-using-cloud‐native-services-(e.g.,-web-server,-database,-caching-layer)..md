@@ -1,8 +1,4 @@
-Test
-
-![](https://github.com/zoopaworld/CozyCloudCrewChallenge/blob/f705b56b701717581a3c074dee3e9f38a83d82a5/multi%20tier%20architecture%20Ebuka%20.png)   
-
-
+![Multi-tier solution architecture (webserver, database, & cache layer)](![](https://github.com/zoopaworld/CozyCloudCrewChallenge/blob/f705b56b701717581a3c074dee3e9f38a83d82a5/multi%20tier%20architecture%20Ebuka%20.png)
   
 ## Solution Architecture
 I have designed a solution architecture within my vpc (virtual private cloud) that leverages managed servers with AWS Elastic Beanstalk. The managed servers handle the scalability and availability of the system. It also manages the application hosting.  
@@ -18,5 +14,7 @@ The application is connected to a relational database to handle application info
 
 > Finally, the architecture includes some additional services, such as Active Directory, which is a directory service that enables users to locate resources and other users in a network, and Elastic Beanstalk, which is an easy-to-use service for deploying and managing applications in multiple languages, including Java, .NET, Node.js, PHP, Python, Ruby, and Go.
 
-> Overall, this architecture provides a robust and scalable solution for hosting and managing a complex application in the cloud.
+> Overall, this architecture provides a robust and scalable solution for hosting and managing a complex application in the cloud.      
+
+## Deployment Steps
 
