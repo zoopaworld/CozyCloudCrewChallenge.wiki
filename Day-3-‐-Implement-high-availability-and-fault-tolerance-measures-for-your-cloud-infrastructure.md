@@ -1,5 +1,18 @@
-Highly available resources switch to back up when a Failure occurs (examples Auto scaler, load balancer, Elastic IP, Route 53, CloudWatch). Aim is 99.9999% uptime.  Redundancy; Typically within availability zone and region
+**Highly available** resources switch to back up when a failure occurs (examples Auto scaler, load balancer, Elastic IP, Route 53, CloudWatch).   
+Aim is 99.9999% uptime.  Redundancy - Typically within availability zone and region
 
-Fault-tolerant systems continue functioning without requiring a switch (i.e. its architecture is "fault-tolerant"). Examples (S3, RDS, SQS, SimpleDB) Aim is 0% downtime. Redundancy; Global level redundancy (typically across multiple regions)
+**Fault-tolerant** systems continue functioning without requiring a switch (i.e. its architecture is "fault-tolerant"). Examples (S3, RDS, SQS, SimpleDB).  
+ Aim is 0% downtime. Redundancy - Global level redundancy (typically across multiple regions)
 
-Fault tolerance >> Highly Available (all Highly available architecture is not Fault-tolerant, but all Fault-tolerant systems are highly available)
+Fault tolerance >> Highly Available (all Highly available architectures _are not_ Fault-tolerant, but all Fault-tolerant systems are highly available)
+
+**Best Practices:**   
+* Multi-AZ Deployment: Use multiple availability zones (AZs) within a region to enhance fault tolerance.
+* Database Replication: Set up read replicas and automated backups for databases.
+* Content Delivery Networks (CDNs): Cache content closer to users for faster access and better availability.
+* Health Checks: Regularly monitor the health of resources and replace unhealthy instances.
+* Immutable Infrastructure: Treat infrastructure as code and replace instances instead of patching them.      
+
+    
+_**Reference**_   
+https://www.locuz.com/blog-details/building-resilient-cloud-infrastructure-ensuring-high-availability-fault-tolerance
