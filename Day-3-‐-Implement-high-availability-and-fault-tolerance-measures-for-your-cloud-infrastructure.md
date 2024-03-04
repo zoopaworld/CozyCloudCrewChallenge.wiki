@@ -15,6 +15,8 @@ Fault tolerance >> Highly Available (all Highly available architectures _are not
 * Health Checks: Regularly monitor the health of resources and replace unhealthy instances.
 * Immutable Infrastructure: Treat infrastructure as code and replace instances instead of patching them.      
 
+![](https://github.com/zoopaworld/CozyCloudCrewChallenge/blob/f705b56b701717581a3c074dee3e9f38a83d82a5/multi%20tier%20architecture%20Ebuka%20.png) 
+
     
 _**Reference**_   
 https://www.locuz.com/blog-details/building-resilient-cloud-infrastructure-ensuring-high-availability-fault-tolerance
