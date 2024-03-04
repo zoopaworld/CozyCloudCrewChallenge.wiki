@@ -18,7 +18,7 @@ Fault tolerance >> Highly Available (all Highly available architectures _are not
 ![](https://github.com/zoopaworld/CozyCloudCrewChallenge/blob/f705b56b701717581a3c074dee3e9f38a83d82a5/multi%20tier%20architecture%20Ebuka%20.png) 
 
 ### Solution Explanation
-Using the architecture from day 1; the components for high availability are captured by the elastic beanstalk managed service. Cloudwatch and Route53 are also leveraged for application monitoring and DNS resolution. This ensures that the application is highly available. For Storage services, global-level infrastructure services such as RDS and S3 have been leveraged to ensure data availability and redundancy. This ensures high fault tolerance for our data. The data is also protected via a secure firewall to ensure unwarranted access is eliminated. 
+Using the architecture from _Day 1_; the components for high availability are captured by the elastic beanstalk managed service. Cloudwatch and Route53 are also leveraged for application monitoring and DNS resolution. This ensures that the application is highly available. For Storage services, global-level infrastructure services such as RDS and S3 have been leveraged to ensure data availability and redundancy. This ensures high fault tolerance for our data. The data is also protected via a secure firewall to ensure unwarranted access is eliminated. 
 
     
 _**Reference**_   
