@@ -1,9 +1,11 @@
 ### Definitions
-Disaster recovery is the process and set of procedures to restore data, applications, and systems to their pre-defined state following a disruptive event.        
+**Disaster recovery** is the process and set of procedures to restore data, applications, and systems to their pre-defined state following a disruptive event.        
 
-A failover test is a controlled experiment conducted to ensure that a backup or redundant system can seamlessly take over the functions of the primary system in case of a failure.    
+**A Disaster Recovery Plan** is a structured set of instructions or procedures that your business can follow in the face of unexpected incidents or disasters. These could range from natural disasters such as floods or earthquakes to IT-specific issues like system failures or cyberattacks.   
 
-High availability refers to the capability of a system or service to remain operational and accessible for users with minimal downtime or interruptions.      
+**A failover test** is a controlled experiment conducted to ensure that a backup or redundant system can seamlessly take over the functions of the primary system in case of failure.    
+
+**High availability **refers to the capability of a system or service to remain operational and accessible for users with minimal downtime or interruptions.      
 
 **_Three (3) types of disasters include:_**
 1. Natural disasters (e.g., earthquakes, hurricanes, floods)
