@@ -17,7 +17,7 @@ A timer with a 10-second delay
 
 ### HelloWorld example
 ![Hello world example](https://github.com/zoopaworld/CozyCloudCrewChallenge/blob/20149463accd5b2e6bf55d46c6ff79e702f8c11b/step%20functions%20hello%20world%20example.png)   
-A hello world example with 2 parallel branching   
+A hello world example with 2 parallel state branching   
 
 
 _**Resources / links**_    
