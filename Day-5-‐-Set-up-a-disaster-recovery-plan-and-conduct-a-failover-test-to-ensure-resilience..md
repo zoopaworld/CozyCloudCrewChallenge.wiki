@@ -66,6 +66,7 @@
 
 
 
-Resources    
-https://youtu.be/cJZw5mrxryA?si=MDqoqHuNSrlMxNH5   
-https://youtu.be/_4hESnziWIE?si=u-YZZmK-gufzxQxB
+Resources     
+https://learn.g2.com/disaster-recovery-plan   
+https://youtu.be/cJZw5mrxryA?si=MDqoqHuNSrlMxNH5      
+https://youtu.be/_4hESnziWIE?si=u-YZZmK-gufzxQxB    
