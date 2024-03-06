@@ -3,7 +3,12 @@ Disaster recovery is the process and set of procedures to restore data, applicat
 
 A failover test is a controlled experiment conducted to ensure that a backup or redundant system can seamlessly take over the functions of the primary system in case of a failure.    
 
-High availability refers to the capability of a system or service to remain operational and accessible for users with minimal downtime or interruptions.    
+High availability refers to the capability of a system or service to remain operational and accessible for users with minimal downtime or interruptions.      
+
+**_Three (3) types of disasters include:_**
+1. Natural disasters (e.g., earthquakes, hurricanes, floods)
+1. Human-made disasters (e.g., cyberattacks, infrastructure failures, industrial accidents)
+1. Technological disasters (e.g., software failures, data breaches, power outages)   
 
 > ### AI assisted    
 > Setting up a disaster recovery (DR) plan and conducting failover tests are crucial steps in ensuring resilience for your systems and data. Here's a general guide on how to set up a DR plan and conduct a failover test:
@@ -60,4 +65,5 @@ High availability refers to the capability of a system or service to remain oper
 
 
 Resources    
-https://youtu.be/cJZw5mrxryA?si=MDqoqHuNSrlMxNH5
+https://youtu.be/cJZw5mrxryA?si=MDqoqHuNSrlMxNH5   
+https://youtu.be/_4hESnziWIE?si=u-YZZmK-gufzxQxB
