@@ -14,3 +14,4 @@ _**Resources / links**_
 1. https://catalog.workshops.aws/stepfunctions/en-US/introduction/workflows
 1. https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html
 1. https://youtu.be/QXh2WF1EJvs?si=JKPMVCbHobb7Y23K
+1. https://docs.aws.amazon.com/step-functions/latest/dg/sample-etl-orchestration.html
