@@ -17,7 +17,15 @@ A timer with a 10-second delay
 
 ### HelloWorld example
 ![Hello world example](https://github.com/zoopaworld/CozyCloudCrewChallenge/blob/20149463accd5b2e6bf55d46c6ff79e702f8c11b/step%20functions%20hello%20world%20example.png)   
-A hello world example with 2 parallel state branching   
+A hello world example with 2 parallel state branching    
+
+### Lamda orchestration service
+![State machine configuration](https://github.com/zoopaworld/CozyCloudCrewChallenge/blob/6e3751639a3ce900e34f628667ba47aa755ebcdd/step%20functions%20stock.png)    
+State machine configuration  
+
+![Execution out using sample data](https://github.com/zoopaworld/CozyCloudCrewChallenge/blob/6e3751639a3ce900e34f628667ba47aa755ebcdd/step%20functions%20stock%202.png)   
+Execution output using sample data
+
 
 
 _**Resources / links**_    
