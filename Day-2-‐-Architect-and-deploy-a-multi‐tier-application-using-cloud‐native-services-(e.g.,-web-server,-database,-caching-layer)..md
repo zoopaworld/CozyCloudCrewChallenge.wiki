@@ -17,5 +17,5 @@ The application is connected to a relational database to handle application info
 > Overall, this architecture provides a robust and scalable solution for hosting and managing a complex application in the cloud.      
 
 ## Deployment Steps    
-TBD   
+_To be shown_
 
