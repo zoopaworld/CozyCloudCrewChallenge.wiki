@@ -13,7 +13,7 @@ _Multi-tier solution architecture (webserver, database, & cache layer_
 _VPC peering between regions_     
 
 
-#LearnToCloud #CozyCrew #CozyCrew30DayCloudChallenge
+_#LearnToCloud #CozyCrew #CozyCrew30DayCloudChallenge_
 
 
 
