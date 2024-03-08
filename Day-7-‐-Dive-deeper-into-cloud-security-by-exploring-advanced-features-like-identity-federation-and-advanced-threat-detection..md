@@ -33,7 +33,7 @@ Amazon Guard duty for intelligent threat detection
 
 
 
-## Key terms learned / explored    
+## Key services learned / explored    
 
 **Access versus Authorization:** Access and authorization are two important concepts in security. Access refers to the ability to access a resource, while authorization refers to the permissions that determine what actions can be performed on a resource. For example, you may have access to a file, but you may not have permission to modify it.    
 
