@@ -20,7 +20,7 @@ Cognito federated services using multiple IDPs and serving multiple applications
 
 
 ## Advanced Threat Detection with Amazon GuardDuty
-Amazon GuardDuty is a threat detection service that continuously monitors AWS accounts and workloads for malicious activity and unauthorized behavior.
+Amazon GuardDuty is a threat detection service that continuously monitors AWS accounts and workloads for malicious activity and unauthorized behavior.    
 **Key features:**
 * Machine Learning: GuardDuty uses ML, anomaly detection, and threat intelligence to identify and prioritize potential threats.
 * Security Findings: Detailed security findings help with visibility and remediation.
