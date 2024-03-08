@@ -10,7 +10,10 @@ It's been frankly a lot of work, but also a very good experience for me. I am ta
 _Multi-tier solution architecture (webserver, database, & cache layer_     
 
 ![VPC peering between regions](https://github.com/zoopaworld/CozyCloudCrewChallenge/blob/a547fbb7030ae633d69b69ba0c816887048491c3/Day%206%20-%20architecture%20diagram%20VPC%20peering.jpg)    
-_VPC peering between regions_
+_VPC peering between regions_     
+
+
+#LearnToCloud #CozyCrew #CozyCrew30DayCloudChallenge
 
 
 
