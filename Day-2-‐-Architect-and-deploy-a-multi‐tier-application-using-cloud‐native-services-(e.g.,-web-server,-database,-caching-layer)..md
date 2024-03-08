@@ -1,5 +1,6 @@
-![Multi-tier solution architecture (webserver, database, & cache layer)](![](https://github.com/zoopaworld/CozyCloudCrewChallenge/blob/f705b56b701717581a3c074dee3e9f38a83d82a5/multi%20tier%20architecture%20Ebuka%20.png)
-  
+Multi-tier solution architecture (webserver, database, & cache layer)   
+![Multi-tier solution architecture (webserver, database, & cache layer)](https://github.com/zoopaworld/CozyCloudCrewChallenge/blob/f705b56b701717581a3c074dee3e9f38a83d82a5/multi%20tier%20architecture%20Ebuka%20.png)    
+
 ## Solution Architecture
 I have designed a solution architecture within my vpc (virtual private cloud) that leverages managed servers with AWS Elastic Beanstalk. The managed servers handle the scalability and availability of the system. It also manages the application hosting.  
 
