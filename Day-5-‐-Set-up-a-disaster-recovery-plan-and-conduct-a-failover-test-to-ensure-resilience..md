@@ -12,7 +12,7 @@
 1. Human-made disasters (e.g., cyberattacks, infrastructure failures, industrial accidents)
 1. Technological disasters (e.g., software failures, data breaches, power outages)   
 
-> ### AI assisted    
+> **_AI assisted_**    
 > Setting up a disaster recovery (DR) plan and conducting failover tests are crucial steps in ensuring resilience for your systems and data. Here's a general guide on how to set up a DR plan and conduct a failover test:
 
 > **1. Assess Risks and Requirements:**
