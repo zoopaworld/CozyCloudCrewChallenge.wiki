@@ -1,4 +1,4 @@
-### Welcome to the CozyClowCrew 30-day challenge!     
+### Welcome to the CozyCloudCrew 30-day challenge!     
 
 This challenge is the brainchild of @IYamSnaxx and @ShaeInTheCloud to help people looking to get better in cloud technologies and design, challenge and push themselves to work on quasi-real-world applications and scenarios.    
 
