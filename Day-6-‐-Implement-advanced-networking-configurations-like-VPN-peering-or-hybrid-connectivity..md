@@ -6,7 +6,7 @@ _VPC peering between two (2) regions_
 
 This architecture shows an EC2 instance in the us-east-2 region (Ohio), connected to the us-west-2 region (Oregon) over a peering connection. Additional access is set using the route tables to enable traffic flow, and setting the security groups for the EC2 and RDS instances to let traffic in from the external VPC resource.      
 
-> ### _AI-assisted explanation_     
+>  **_AI-assisted explanation_**     
 > The image shows a diagram of a multi-region VPC peering setup between two Amazon Web Services (AWS) Virtual Private Clouds (VPCs) in the Ohio (us-east-2) and Oregon (us-west-2) regions.
 
 > The VPC in the Ohio region has a CIDR block of 172.31.0.0/16 and has a public subnet with a CIDR block of 172.31.0.0/20. The VPC in the Oregon region has a CIDR block of 192.168.0.0/16 and has a public subnet with a CIDR block of 192.168.0.0/20 and a private subnet with a CIDR block of 192.168.0.0/25.
