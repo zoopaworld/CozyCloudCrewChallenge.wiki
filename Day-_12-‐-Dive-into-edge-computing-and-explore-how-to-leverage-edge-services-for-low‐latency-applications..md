@@ -1,1 +1,1 @@
-TBD
+## [Day 12 - Dive into edge computing and explore how to leverage edge services for low-latency applications.](https://github.com/zoopaworld/CozyCloudCrewChallenge/blob/f3a9e1951dc4face226821c0c7a535d404c7dada/Day%2012%20-%20Dive%20into%20edge%20computing%20and%20explore%20how%20to%20leverage%20edge%20services%20for%20low-latency%20applications..pdf)
