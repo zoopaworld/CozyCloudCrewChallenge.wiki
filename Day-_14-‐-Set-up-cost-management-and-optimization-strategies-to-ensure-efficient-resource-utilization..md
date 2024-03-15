@@ -1,1 +1,1 @@
-T
+[Day 14 - Set up cost management and optimization strategies to ensure efficient resource utilization.](https://github.com/zoopaworld/CozyCloudCrewChallenge/blob/bedaba45cf3a35a50d0e44747a8a15c944a21a17/Day%2014%20-%20Set%20up%20cost%20management%20and%20optimization%20strategies%20to%20ensure%20efficient%20resource%20utilization..pdf)
