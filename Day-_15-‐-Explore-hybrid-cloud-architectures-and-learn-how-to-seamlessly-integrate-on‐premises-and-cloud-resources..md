@@ -1,1 +1,1 @@
-TBD
+## [Day 15 - Explore hybrid cloud architectures and learn how to seamlessly integrate on-premises and cloud resources.](https://github.com/zoopaworld/CozyCloudCrewChallenge/blob/80f479ed0b56e357f8728e24c8323b0ff5c43702/Day%2015%20-%20Explore%20hybrid%20cloud%20architectures%20and%20learn%20how%20to%20seamlessly%20integrate%20on-premises%20and%20cloud.pdf)
