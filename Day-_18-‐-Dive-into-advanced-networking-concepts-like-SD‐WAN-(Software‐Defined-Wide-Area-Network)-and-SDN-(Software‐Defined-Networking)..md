@@ -1,1 +1,1 @@
-TBD
+## [Day 18 - Dive into advanced networking concepts like SD-WAN and SDN.](https://github.com/zoopaworld/CozyCloudCrewChallenge/blob/87b023fe41214f53a9cb6f30597da0ceb010e13a/Day%2018%20-%20Dive%20into%20advanced%20networking%20concepts%20like%20SD-WAN%20and%20SDN..pdf)
