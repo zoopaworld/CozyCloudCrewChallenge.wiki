@@ -1,1 +1,1 @@
-TBD
+## [Day 17 - Design and implement a serverless API ecosystem using cloud-native API management services.](https://github.com/zoopaworld/CozyCloudCrewChallenge/blob/80d9055d0f6736f50abce8dfbe449d71b1c7ea12/Day%2017%20-%20Design%20and%20implement%20a%20serverless%20API%20ecosystem%20using%20cloud-native%20API%20management%20services..pdf)
