@@ -1,1 +1,1 @@
-TBD
+## [Day 20 - Explore advanced security concepts like zero trust architecture and continuous security monitoring.](https://github.com/zoopaworld/CozyCloudCrewChallenge/blob/7c96d38e130207f6199033d2ed224c50dcc6e82f/Day%2020%20-%20Explore%20advanced%20security%20concepts%20like%20zero%20trust%20architecture%20and%20continuous%20security.pdf)
